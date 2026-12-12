@@ -1,0 +1,33 @@
+/* Project catalogue. Add, remove or edit entries freely.
+   Format: [title, [domains], short description, [tech stack]] */
+window.PROJECTS = [
+  ["Crop Disease Detector", ["Deep Learning", "Computer Vision"], "Identifies leaf diseases from a phone photo and suggests next steps.", ["PyTorch", "CNN", "Flask"]],
+  ["College Helpdesk Chatbot", ["Gen-AI", "NLP"], "Answers student questions from college documents and cites its sources.", ["LangChain", "RAG", "FastAPI"]],
+  ["Certificate Verification on Blockchain", ["Blockchain"], "Issues tamper-evident certificates that anyone can verify by ID.", ["Solidity", "Ethereum", "React"]],
+  ["Phishing Link Shield", ["Cybersecurity", "Machine Learning"], "A browser extension that flags suspicious links as you browse.", ["XGBoost", "JavaScript", "Flask"]],
+  ["Smart Attendance with Face Recognition", ["Computer Vision", "AI"], "Marks classroom attendance from a camera and exports daily reports.", ["OpenCV", "Python", "SQLite"]],
+  ["Local Services Booking App", ["Mobile App"], "Book electricians, tutors and more with live status updates.", ["React Native", "Node.js", "MongoDB"]],
+  ["Resume Screening Assistant", ["NLP", "Machine Learning"], "Ranks resumes against a job description and explains each score.", ["spaCy", "scikit-learn", "Streamlit"]],
+  ["Road Damage Mapper", ["Deep Learning", "Computer Vision"], "Detects potholes and cracks in video and plots them on a map.", ["YOLOv8", "Python", "Leaflet"]],
+  ["Student Performance Predictor", ["Machine Learning"], "Highlights students who may need support, with clear reasons.", ["pandas", "Random Forest", "Streamlit"]],
+  ["Meeting Notes Summarizer", ["Gen-AI", "NLP"], "Turns recorded meetings into summaries and action items.", ["Whisper", "Transformers", "Flask"]],
+  ["Network Intrusion Monitor", ["Cybersecurity", "Deep Learning"], "Watches network traffic and raises alerts on unusual behaviour.", ["TensorFlow", "LSTM", "Dash"]],
+  ["Secure Voting Ledger", ["Blockchain", "Cybersecurity"], "A campus election prototype with auditable, one-vote-per-person records.", ["Solidity", "Web3", "React"]],
+  ["Sign Language Translator", ["Deep Learning", "AI"], "Converts hand gestures from a webcam into text and speech.", ["MediaPipe", "TensorFlow", "Python"]],
+  ["Fake News Analyzer", ["NLP", "Deep Learning"], "Scores news articles for credibility and shows the signals used.", ["BERT", "Transformers", "Flask"]],
+  ["Expense Tracker with Insights", ["Mobile App", "Machine Learning"], "Scans bills, sorts spending and forecasts next month.", ["React Native", "OCR", "Firebase"]],
+  ["AI Interview Coach", ["AI", "Gen-AI"], "Runs mock interviews and gives feedback on each answer.", ["LLM", "Python", "React"]],
+  ["Document Question Answering", ["Gen-AI"], "Upload PDFs and ask questions in plain language.", ["RAG", "LangChain", "Streamlit"]],
+  ["Online Exam Portal", ["Web Development"], "Timed tests with automatic marking and result reports.", ["React", "Node.js", "MySQL"]],
+  ["E-Commerce Store", ["Web Development"], "Product listing, cart, test payments and an admin panel.", ["React", "Express", "MongoDB"]],
+  ["Hospital Appointment System", ["Web Development"], "Patients book slots and doctors manage their day.", ["Django", "PostgreSQL", "Bootstrap"]],
+  ["Smart Irrigation System", ["IoT"], "Waters plants based on soil moisture, with a live dashboard.", ["ESP32", "Sensors", "MQTT"]],
+  ["Home Automation Controller", ["IoT"], "Switch and monitor devices from your phone.", ["NodeMCU", "Firebase", "Android"]],
+  ["Air Quality Monitor", ["IoT", "Data Science"], "Collects pollution readings and charts the trends.", ["Arduino", "Python", "Grafana"]],
+  ["Sales Forecasting Dashboard", ["Data Science", "Machine Learning"], "Predicts demand and shows it in clear charts.", ["pandas", "Prophet", "Power BI"]],
+  ["Movie Recommendation Engine", ["Data Science", "Machine Learning"], "Suggests films based on viewing history.", ["Python", "scikit-learn", "Flask"]],
+  ["Cloud File Sharing", ["Cloud", "Web Development"], "Upload and share files with expiring secure links.", ["AWS S3", "Lambda", "React"]],
+  ["Cloud Cost Monitor", ["Cloud"], "Tracks usage and alerts when spending rises.", ["AWS", "Python", "Grafana"]],
+  ["Supply Chain Tracker", ["Blockchain"], "Traces a product from maker to buyer.", ["Solidity", "Hardhat", "React"]],
+  ["Campus Event App", ["Mobile App"], "Event listings, registration and QR entry passes.", ["Flutter", "Firebase", "Dart"]]
+];
